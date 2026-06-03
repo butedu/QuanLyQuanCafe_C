@@ -25,6 +25,16 @@ typedef struct {
     int trangThai;
 } HoaDon;
 
+typedef struct
+{
+    int ngay;
+    int thang;
+    int nam;
+    int gio;
+    int phut;
+    int giay;
+} DateTime;
+
 //Chi tiet Hoa Don
 typedef struct {
     char maHoaDon[20];
